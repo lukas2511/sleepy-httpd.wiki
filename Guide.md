@@ -7,6 +7,8 @@ I used https://github.com/pfalcon/esp-open-sdk, and modified the makefile of thi
 - ```make```, wait a few minutes, done.
 - Add ```export PATH="${PATH}:/opt/Espressif/xtensa-lx106-elf/bin``` to your .bashrc, .profile, .zshrc, whatever. Or just run it every time you want to use the toolchain.
 
+I found a problem with the sdk, I had to open ```xtensa-lx106-elf/xtensa-lx106-elf/sysroot/usr/include/c_types.h``` and replace the ```#if 0``` at the top with ```#if 1```.
+
 # Build sleepy-httpd
 
 - Clone the repository
